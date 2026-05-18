@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>My Profile</h2>
+
+<form method="POST" enctype="multipart/form-data">
+    <div>
+        <label>Display Name:</label><br>
+        <input type="text" name="name" placeholder="Enter display name" required>
+    </div>
+
+    <div>
+        <label>Upload Profile Picture:</label><br>
+        <input type="file" name="image" accept=".jpg,.jpeg,.png">
+    </div>
+
+    <br>
+    <button type="submit">Update Profile</button>
+</form>
+
+<hr>
+
+{% if user.display_name %}
+    <p><strong>Name:</strong> {{ user.display_name }}</p>
+{% endif %}
+
+{% if user.image_filename %}
+    <p><strong>Profile Picture:</strong></p>
+    <img src="{{ url_for('static', filename='uploads/' + user.image_filename) }}" 
+         alt="Profile Image" width="150">
+{% else %}
+    <p>No profile image uploaded.</p>
+{% endif %}
+
+{% endblock %}
+
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>Profile</h2>
+
+<form method="POST" enctype="multipart/form-data">
+    <input type="text" name="name" placeholder="Display Name"><br>
+    <input type="file" name="image"><br>
+    <button type="submit">Update</button>
+</form>
+
+{% if user.image_filename %}
+<img src="{{ url_for('static', filename='uploads/' + user.image_filename) }}" width="150">
+{% endif %}
+
+{% endblock %}

@@ -1,0 +1,66 @@
+/* General Page Styling */
+body {
+    background-color: #F8F8F8; /* Light Gray */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: #44443B; /* Dark Gray */
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #44443B; /* Dark Gray */
+    color: #EC7A1C; /* Orange */
+    padding: 10px;
+}
+
+nav a {
+    color: #EC7A1C;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+/* Hover Effect (connects to Data & Observation #16) */
+nav a:hover {
+    text-decoration: underline;
+    color: #FFA500;
+}
+
+/* Header */
+header {
+    padding: 10px;
+    background: #9B806E; /* Warm Taupe */
+    text-align: center;
+    color: #44443B;
+}
+
+/* Logo */
+header img {
+    width: 80px;
+    height: auto;
+}
+
+/* Buttons */
+button {
+    background-color: #90462C; /* Deep Rust */
+    color: #E6E4E0;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #EC7A1C;
+}
+
+/* Form Spacing (connects to Data & Observation #20) */
+form div {
+    margin-bottom: 10px;
+}
+
+/* Optional Input Styling (connects to #17) */
+.input-field {
+    padding: 5px;
+    width: 250px;
+}
